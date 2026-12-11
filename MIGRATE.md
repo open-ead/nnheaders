@@ -10,7 +10,7 @@ for each phase.
 | ---- | ---- |
 | Phase 1: Port current `nnsdk` files | ✅ Done |
 | Phase 1: Port current `nnware` files | ✅ Done |
-| Phase 1.5 Port `nnheaders` PRs | In Review |
+| Phase 1.5 Port `nnheaders` PRs | ✅ Done |
 | Phase 2: `sead` compatibility gate (default on) |✅ Done |
 | Phase 2: `NintendoSDK-NEX` compatibility gate (default on) | ✅ Done |
 | Phase 2: `eui` compatibility gate (default on) | ✅ Done |
